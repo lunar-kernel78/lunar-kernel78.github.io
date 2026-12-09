@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>甜心vlog官网入口网页版 | 甜心vlog官方品牌站 · 生活方式影像社区</title>
+<meta name="description" content="甜心vlog官网入口网页版是甜心vlog官方品牌网站，汇聚生活方式短视频、影像创作指南与创作者社区，提供网页版直达入口、内容分区与投稿通道。">
+<meta name="keywords" content="甜心vlog官网入口网页版,甜心vlog,生活方式vlog,影像创作,短视频社区">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="甜心vlog官网入口网页版 · 甜心vlog官方品牌站">
+<meta property="og:description" content="甜心vlog官方网页版入口，记录生活方式的影像社区，提供内容分区、创作者指南与投稿通道。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.tianxinvlog.example/">
+<style>
+:root{
+  --brand:#e8506f;
+  --brand-deep:#b8324f;
+  --brand-soft:#ffe6ec;
+  --accent:#5f4bd8;
+  --accent-soft:#ece9ff;
+  --ink:#201c2b;
+  --ink-2:#4a4457;
+  --ink-3:#7b7489;
+  --line:#ebe6f0;
+  --bg:#fdfbff;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(80,40,90,.09);
+  --shadow-sm:0 4px 14px rgba(80,40,90,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.6rem,4.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,3vw,1.85rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:.3em .9em;border-radius:999px;margin-bottom:.9rem;
+}
+.lead{font-size:1.05rem;color:var(--ink-3)}
+
+/* 顶栏 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,251,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+}
+nav.main{display:flex;align-items:center;gap:.2rem}
+nav.main a{
+  color:var(--ink-2);font-size:.93rem;font-weight:600;
+  padding:.5rem .7rem;border-radius:9px;transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none}
+.nav-actions{display:flex;align-items:center;gap:.55rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+  border:1px solid transparent;border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.92rem;font-weight:700;
+  padding:.62em 1.25em;transition:.2s;text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 8px 20px rgba(232,80,111,.3)}
+.btn-primary:hover{box-shadow:0 12px 26px rgba(232,80,111,.4)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.menu-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;color:var(--ink);
+  font-size:1.15rem;line-height:1;padding:0;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,var(--accent-soft),transparent 70%),
+    radial-gradient(760px 400px at 4% 8%,var(--brand-soft),transparent 72%),
+    linear-gradient(180deg,#fff,var(--bg));
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero h1{margin-bottom:.5rem}
+.hero h1 em{font-style:normal;color:var(--brand-deep);background:linear-gradient(transparent 62%,var(--brand-soft) 62%)}
+.hero p.lead{max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.83rem;color:var(--ink-3)}
+.hero-media{position:relative}
+.hero-media img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-10px;bottom:16px;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+  font-size:.85rem;font-weight:700;color:var(--ink-2);
+}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 0 rgba(232,80,111,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(232,80,111,0)}100%{box-shadow:0 0 0 0 rgba(232,80,111,0)}}
+
+/* 通用卡片 */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e0d5ee}
+
+/* 入口区 */
+.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.entry-card{padding:1.5rem}
+.entry-card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.25rem;margin-bottom:.9rem;
+}
+.entry-card:nth-child(2) .ico{background:var(--accent-soft);color:var(--accent)}
+.entry-card:nth-child(3) .ico{background:#e5f6f0;color:#1f7a5c}
+.entry-card h3{margin-bottom:.4rem}
+.entry-card p{font-size:.93rem;margin-bottom:1rem}
+.entry-card .mini{font-size:.82rem;color:var(--ink-3);display:flex;align-items:center;gap:.4rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.15rem 1rem 1rem;counter-increment:step;
+}
+.step::before{
+  content:counter(step,decimal-leading-zero);
+  font-weight:800;font-size:.8rem;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:8px;padding:.15em .5em;display:inline-block;margin-bottom:.5rem;
+}
+.step h4{margin:0 0 .25rem;font-size:.98rem}
+.step p{font-size:.86rem;margin:0;color:var(--ink-3)}
+
+/* 内容分区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45em 1em;font-size:.88rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-deep));border-color:transparent;color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-wrap{margin-left:auto;display:flex;align-items:center;gap:.5rem;position:relative}
+.search-wrap input{
+  font-family:inherit;font-size:.9rem;color:var(--ink);
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  padding:.55em 1em .55em 2.2em;width:220px;transition:.2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.search-wrap::before{content:"⌕";position:absolute;left:.85em;top:50%;transform:translateY(-52%);color:var(--ink-3);font-size:1rem;pointer-events:none}
+.search-hint{font-size:.82rem;color:var(--ink-3);margin:-.9rem 0 1.1rem;min-height:1.3em}
+
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.vcard{overflow:hidden;display:flex;flex-direction:column}
+.vcard .thumb{position:relative;overflow:hidden}
+.vcard .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.vcard:hover .thumb img{transform:scale(1.045)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-deep);font-size:.74rem;font-weight:700;padding:.25em .7em;border-radius:999px;
+}
+.vcard .body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.vcard h3{font-size:1.03rem;margin-bottom:.35rem}
+.vcard p{font-size:.88rem;color:var(--ink-3);margin-bottom:.9rem}
+.vcard .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--ink-3)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  padding:.3em .8em;display:inline-flex;align-items:center;gap:.35em;transition:.18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:#f6c6d3;color:var(--brand-deep)}
+.like-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.empty-msg{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 创作者 */
+.creator-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.creator{padding:1.3rem;text-align:center}
+.creator img{width:76px;height:76px;border-radius:50%;object-fit:cover;margin:0 auto .75rem;border:3px solid var(--brand-soft)}
+.creator h3{font-size:1rem;margin-bottom:.15rem}
+.creator .role{font-size:.8rem;color:var(--brand-deep);font-weight:700;margin-bottom:.55rem}
+.creator p{font-size:.86rem;color:var(--ink-3);margin-bottom:.9rem}
+.icon-links{display:flex;justify-content:center;gap:.45rem}
+.icon-btn{
+  width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:#fff;
+  cursor:pointer;font-size:.9rem;color:var(--ink-2);display:grid;place-items:center;
+  font-family:inherit;transition:.18s;padding:0;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:#f6c6d3;color:var(--brand-deep)}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 指南 */
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start}
+.guide-list{display:grid;gap:.8rem}
+.guide-item{
+  display:flex;gap:.9rem;padding:1rem 1.1rem;background:#fff;border:1px solid var(--line);border-radius:14px;
+  transition:.2s;
+}
+.guide-item:hover{border-color:#e0d5ee;box-shadow:var(--shadow-sm);transform:translateY(-2px)}
+.guide-item .n{
+  flex:none;width:34px;height:34px;border-radius:10px;background:var(--accent-soft);
+  color:var(--accent);font-weight:800;font-size:.9rem;display:grid;place-items:center;
+}
+.guide-item h3{font-size:.98rem;margin-bottom:.2rem}
+.guide-item p{font-size:.88rem;color:var(--ink-3);margin:0}
+.quote-box{
+  background:linear-gradient(140deg,#fff,var(--brand-soft));
+  border:1px solid #f7d3dd;border-radius:var(--radius);padding:clamp(1.3rem,3vw,2rem);
+}
+.quote-box h3{margin-bottom:.6rem}
+.quote-box ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+.quote-box li{margin-bottom:.45rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:.2s}
+.faq details[open]{border-color:#e6d7f2;box-shadow:var(--shadow-sm)}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;padding:.95rem 0;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.15rem;color:var(--brand-deep);font-weight:700;transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.faq .answer{padding:0 0 1rem;font-size:.93rem;color:var(--ink-2)}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,#2c2340,#4a3357 55%,#6a3a56);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(60,30,70,.25);
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:#e3d8ec}
+.sub-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.sub-form input{
+  flex:1 1 190px;min-width:0;font-family:inherit;font-size:.93rem;color:var(--ink);
+  border:1px solid transparent;border-radius:999px;padding:.75em 1.1em;background:#fff;
+}
+.sub-form input:focus{outline:3px solid var(--brand);outline-offset:1px}
+.sub-msg{font-size:.85rem;margin:.8rem 0 0;color:#ffd7e1;min-height:1.2em}
+
+/* 页脚 */
+footer.site{
+  border-top:1px solid var(--line);background:#faf7fd;
+  padding:clamp(2rem,5vw,3.2rem) 0 1.4rem;margin-top:0;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:2rem}
+.foot-grid h4{font-size:.92rem;margin-bottom:.7rem;color:var(--ink)}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.foot-grid ul a{font-size:.88rem;color:var(--ink-3)}
+.foot-grid ul a:hover{color:var(--brand-deep)}
+.foot-grid p{font-size:.88rem;color:var(--ink-3);max-width:26rem}
+.foot-bottom{
+  border-top:1px solid var(--line);padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;
+  font-size:.82rem;color:var(--ink-3);
+}
+.foot-bottom .links{display:flex;flex-wrap:wrap;gap:1rem}
+
+/* Toast & 顶部 */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#2c2340;color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow);z-index:120;
+  opacity:0;pointer-events:none;transition:.28s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;border:none;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(232,80,111,.36);
+  opacity:0;pointer-events:none;transition:.25s;z-index:110;display:grid;place-items:center;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr 1fr;gap:2rem}
+  .entry-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .creator-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .guide-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem 4vw 1rem;
+    box-shadow:0 14px 24px rgba(80,40,90,.09);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.8rem .6rem;border-radius:10px;font-size:.98rem;border-bottom:1px solid #f4eff8}
+  nav.main a:last-child{border-bottom:none}
+  .menu-toggle{display:grid;place-items:center}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .entry-grid,.grid-cards,.creator-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr;gap:1.4rem}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.2rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .nav-actions .btn-login{display:none}
+}
+@media (max-width:420px){
+  .btn{font-size:.86rem;padding:.58em 1em}
+  .hero-cta .btn{flex:1 1 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="甜心vlog官网首页">
+      <span class="dot" aria-hidden="true">甜</span>
+      <span>甜心vlog</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#entry">网页版入口</a>
+      <a href="#topics">内容分区</a>
+      <a href="#creators">创作者</a>
+      <a href="#guide">创作指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-login" href="#entry">网页版直达</a>
+      <button class="btn btn-primary" type="button" data-action="join">加入社区</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单" id="menuToggle">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">甜心vlog 官方品牌站</span>
+        <h1 id="heroTitle">甜心vlog官网入口网页版</h1>
+        <p class="lead">用一个网页，打开生活方式的影像世界。甜心vlog 记录日常里的甜意瞬间：清晨的一杯手冲、周末的城市漫游、夜里的光影独白。官网网页版集中呈现内容分区、创作者档案与投稿通道，让每一次观看与分享都更顺畅。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#entry">进入网页版入口</a>
+          <a class="btn btn-ghost" href="#topics">浏览内容分区</a>
+        </div>
+        <div class="hero-stats" aria-label="平台概况">
+          <div><strong>6 大</strong><span>生活方式分区</span></div>
+          <div><strong>120+</strong><span>签约创作者</span></div>
+          <div><strong>每周</strong><span>精选主题更新</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=900&q=70"
+             alt="甜心vlog 创作者在室内布置灯光拍摄生活方式短视频" width="900" height="675" loading="eager">
+        <div class="hero-badge"><span class="pulse" aria-hidden="true"></span>网页版内容每日更新</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入口 -->
+  <section class="section" id="entry" aria-labelledby="entryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Entrance</span>
+        <h2 id="entryTitle">甜心vlog官网入口网页版怎么进入</h2>
+        <p class="lead">网页版无需安装客户端，手机与电脑浏览器均可直接使用。下面是官方入口的组成结构与使用方式，按顺序操作即可完成第一次访问。</p>
+      </div>
+
+      <div class="entry-grid">
+        <article class="card entry-card">
+          <div class="ico" aria-hidden="true">⌂</div>
+          <h3>首页主入口</h3>
+          <p>在浏览器地址栏打开品牌主域名，进入官网首页后即可看到网页版的内容流、分区导航与搜索框。首页默认展示当日精选，适合第一次到访的用户快速了解内容风格。</p>
+          <div class="mini"><span class="pulse" aria-hidden="true"></span>支持手机、平板、桌面浏览器</div>
+        </article>
+        <article class="card entry-card">
+          <div class="ico" aria-hidden="true">⌕</div>
+          <h3>分区直达入口</h3>
+          <p>通过顶部导航的“内容分区”，可以按生活方式主题直接筛选，减少翻找时间。每个分区都有独立的说明与更新节奏，适合有明确观看偏好的用户。</p>
+          <div class="mini">涵盖饮食 · 出行 · 居家 · 影像</div>
+        </article>
+        <article class="card entry-card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>创作者注册入口</h3>
+          <p>想发布自己的生活方式短片，可在网页版提交创作者申请。填写擅长方向、更新频率与代表作链接后，编辑团队会在五个工作日内给出答复。</p>
+          <div class="mini">申请前建议先阅读创作指南</div>
+        </article>
+      </div>
+
+      <div class="steps" aria-label="网页版使用步骤">
+        <div class="step">
+          <h4>确认入口</h4>
+          <p>从品牌主域名进入，避免复制来源不明的跳转链接。</p>
+        </div>
+        <div class="step">
+          <h4>选择分区</h4>
+          <p>用导航或搜索定位感兴趣的生活方式主题。</p>
+        </div>
+        <div class="step">
+          <h4>收藏与订阅</h4>
+          <p>收藏心仪内容，订阅后新片更新会集中提示。</p>
+        </div>
+        <div class="step">
+          <h4>参与创作</h4>
+          <p>提交作品或投稿，与社区创作者一起记录生活。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容分区 -->
+  <section class="section" id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Topics</span>
+        <h2 id="topicsTitle">网页版内容分区与本周精选</h2>
+        <p class="lead">甜心vlog 的内容围绕“可复制的生活方式”展开：不追求滤镜奇观，而是呈现普通人也能实践的日常灵感。用标签筛选或搜索关键词，可以快速定位想看的内容。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容标签筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="饮食" aria-pressed="false">饮食</button>
+        <button class="chip" type="button" data-filter="出行" aria-pressed="false">出行</button>
+        <button class="chip" type="button" data-filter="居家" aria-pressed="false">居家</button>
+        <button class="chip" type="button" data-filter="影像" aria-pressed="false">影像</button>
+        <button class="chip" type="button" data-filter="人物" aria-pressed="false">人物</button>
+        <div class="search-wrap">
+          <label for="topicSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索内容</label>
+          <input id="topicSearch" type="search" placeholder="搜索分区、标题或作者" autocomplete="off">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="grid-cards" id="topicGrid">
+
+        <article class="card vcard" data-tags="饮食 居家">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=720&q=68"
+                 alt="甜心vlog 饮食分区展示的手冲咖啡与早餐桌景" width="720" height="450" loading="lazy">
+            <span class="tag">饮食</span>
+          </div>
+          <div class="body">
+            <h3>十分钟早餐的三套方案</h3>
+            <p>用前一晚的备料换一个不慌乱的早晨，三套组合各有营养侧重，适合通勤与居家两种节奏。</p>
+            <div class="meta">
+              <span>创作者 · 苏梨</span>
+              <button class="like-btn" type="button" data-likes="286" aria-pressed="false">♥ <span>286</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card vcard" data-tags="出行 影像">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=720&q=68"
+                 alt="甜心vlog 出行分区拍摄的城市清晨街道与光影" width="720" height="450" loading="lazy">
+            <span class="tag">出行</span>
+          </div>
+          <div class="body">
+            <h3>城市清晨六点的半小时</h3>
+            <p>避开人流的拍摄路线与光线判断方法，附一段手持稳定运镜的实拍笔记。</p>
+            <div class="meta">
+              <span>创作者 · 林岩</span>
+              <button class="like-btn" type="button" data-likes="412" aria-pressed="false">♥ <span>412</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card vcard" data-tags="居家">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=720&q=68"
+                 alt="甜心vlog 居家中区的客厅一角与自然光布置" width="720" height="450" loading="lazy">
+            <span class="tag">居家</span>
+          </div>
+          <div class="body">
+            <h3>租房也能做的软装改造</h3>
+            <p>不打孔、不换地板，用织物、光源与动线三件事，让出租屋拥有自己的气息。</p>
+            <div class="meta">
+              <span>创作者 · 阿禾</span>
+              <button class="like-btn" type="button" data-likes="198" aria-pressed="false">♥ <span>198</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card vcard" data-tags="影像">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=720&q=68"
+                 alt="甜心vlog 影像分区展示的相机与手持拍摄准备" width="720" height="450" loading="lazy">
+            <span class="tag">影像</span>
+          </div>
+          <div class="body">
+            <h3>手机竖屏的构图清单</h3>
+            <p>画面三分、留白与字幕安全区，一份拍摄前可以逐项核对的清单。</p>
+            <div class="meta">
+              <span>创作者 · 木一</span>
+              <button class="like-btn" type="button" data-likes="357" aria-pressed="false">♥ <span>357</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card vcard" data-tags="人物 饮食">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=720&q=68"
+                 alt="甜心vlog 人物分区记录的甜点店主理人日常工作场景" width="720" height="450" loading="lazy">
+            <span class="tag">人物</span>
+          </div>
+          <div class="body">
+            <h3>一位甜点师的清晨</h3>
+            <p>从备料到开店，跟拍一间小店的四个小时，聊聊坚持手作的理由。</p>
+            <div class="meta">
+              <span>创作者 · 苏梨</span>
+              <button class="like-btn" type="button" data-likes="523" aria-pressed="false">♥ <span>523</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card vcard" data-tags="出行 居家">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=720&q=68"
+                 alt="甜心vlog 出行分区记录的山野露营与夜间营地灯光" width="720" height="450" loading="lazy">
+            <span class="tag">出行</span>
+          </div>
+          <div class="body">
+            <h3>第一次露营的轻量清单</h3>
+            <p>把装备压缩到一个背包，附天气判断与营地选择的基本思路。</p>
+            <div class="meta">
+              <span>创作者 · 林岩</span>
+              <button class="like-btn" type="button" data-likes="274" aria-pressed="false">♥ <span>274</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section class="section" id="creators" aria-labelledby="creatorsTitle" style="background:linear-gradient(180deg,#fff,#faf7fd)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Creators</span>
+        <h2 id="creatorsTitle">网页版创作者档案</h2>
+        <p class="lead">甜心vlog 的创作者来自不同城市与职业，共同点是愿意把过程讲清楚。档案页展示拍摄偏好、更新节奏与代表作品，方便你找到愿意长期关注的人。</p>
+      </div>
+      <div class="creator-grid">
+
+        <article class="card creator">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70"
+               alt="甜心vlog 创作者苏梨的头像照片" width="200" height="200" loading="lazy">
+          <h3>苏梨</h3>
+          <div class="role">饮食 · 甜点</div>
+          <p>偏爱自然光与近景特写，把小厨房里的步骤拆得清楚好懂。</p>
+          <div class="icon-links">
+            <button class="icon-btn" type="button" data-follow="苏梨" aria-pressed="false" aria-label="关注创作者苏梨">＋</button>
+            <button class="icon-btn" type="button" data-copy="甜心vlog 创作者苏梨的主页链接" aria-label="复制苏梨的主页链接">⧉</button>
+          </div>
+        </article>
+
+        <article class="card creator">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70"
+               alt="甜心vlog 创作者林岩的头像照片" width="200" height="200" loading="lazy">
+          <h3>林岩</h3>
+          <div class="role">出行 · 城市</div>
+          <p>城市漫游与轻量露营的记录者，擅长用一条路线串起多个场景。</p>
+          <div class="icon-links">
+            <button class="icon-btn" type="button" data-follow="林岩" aria-pressed="false" aria-label="关注创作者林岩">＋</button>
+            <button class="icon-btn" type="button" data-copy="甜心vlog 创作者林岩的主页链接" aria-label="复制林岩的主页链接">⧉</button>
+          </div>
+        </article>
+
+        <article class="card creator">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70"
+               alt="甜心vlog 创作者阿禾的头像照片" width="200" height="200" loading="lazy">
+          <h3>阿禾</h3>
+          <div class="role">居家 · 软装</div>
+          <p>专注小户型与出租屋改造，强调预算可控与可复原的方案。</p>
+          <div class="icon-links">
+            <button class="icon-btn" type="button" data-follow="阿禾" aria-pressed="false" aria-label="关注创作者阿禾">＋</button>
+            <button class="icon-btn" type="button" data-copy="甜心vlog 创作者阿禾的主页链接" aria-label="复制阿禾的主页链接">⧉</button>
+          </div>
+        </article>
+
+        <article class="card creator">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70"
+               alt="甜心vlog 创作者木一的头像照片" width="200" height="200" loading="lazy">
+          <h3>木一</h3>
+          <div class="role">影像 · 剪辑</div>
+          <p>手机影像教学方向，专注竖屏叙事结构与节奏控制。</p>
+          <div class="icon-links">
+            <button class="icon-btn" type="button" data-follow="木一" aria-pressed="false" aria-label="关注创作者木一">＋</button>
+            <button class="icon-btn" type="button" data-copy="甜心vlog 创作者木一的主页链接" aria-label="复制木一的主页链接">⧉</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作指南 -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">甜心vlog 创作指南</h2>
+        <p class="lead">网页版不只是观看入口，也是创作工具的一部分。以下四个环节是社区反复验证过的方法，适合刚起步的生活方式记录者。</p>
+      </div>
+
+      <div class="guide-grid">
+        <div class="guide-list">
+          <div class="guide-item">
+            <span class="n" aria-hidden="true">01</span>
+            <div>
+              <h3>先定主题，再定镜头</h3>
+              <p>一条短片只讲一件事。把“今天想让人记住什么”写成一页便签，再据此安排开场、过程与收束镜头，剪辑时就不容易松散。</p>
+            </div>
+          </div>
+          <div class="guide-item">
+            <span class="n" aria-hidden="true">02</span>
+            <div>
+              <h3>让自然光成为主角</h3>
+              <p>靠窗的侧光比顶灯更容易呈现食物与织物质感。拍摄前先绕场地一圈，确认光线方向，再决定机位与人物站位。</p>
+            </div>
+          </div>
+          <div class="guide-item">
+            <span class="n" aria-hidden="true">03</span>
+            <div>
+              <h3>声音要单独处理</h3>
+              <p>环境声是氛围的一部分，但人声需要干净。网页版上传支持分轨素材，建议保留一段现场声用于过渡，人声单独录制。</p>
+            </div>
+          </div>
+          <div class="guide-item">
+            <span class="n" aria-hidden="true">04</span>
+            <div>
+              <h3>封面与标题同等重要</h3>
+              <p>封面决定点击，标题决定预期。用一句具体的话描述内容，避免夸张表述，长期来看更能积累稳定观众。</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="quote-box" aria-label="投稿须知">
+          <h3>网页版投稿须知</h3>
+          <ul>
+            <li>作品时长建议 1～8 分钟，竖屏横屏均可。</li>
+            <li>请确认画面、音乐与出镜人物已获得必要授权。</li>
+            <li>提交后进入编辑审核，通常五个工作日内反馈。</li>
+            <li>原创内容将进入分区推荐池，参与每周主题评选。</li>
+            <li>同一作品请勿重复提交，修改后可申请复审。</li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.9rem">
+            <button class="btn btn-primary" type="button" data-action="submit">打开投稿入口</button>
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:linear-gradient(180deg,#faf7fd,#fff)">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于甜心vlog官网入口网页版</h2>
+        <p class="lead">整理访问与使用中最常被问到的问题，点击展开查看回答。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>网页版和客户端有什么区别？</summary>
+          <div class="answer">网页版在浏览器中直接运行，无需下载安装，适合临时观看、分享链接和在电脑上浏览。客户端则在离线缓存与更新提醒上更完整。两者内容同步，收藏与订阅状态互通。</div>
+        </details>
+        <details>
+          <summary>找不到入口时应该怎么确认？</summary>
+          <div class="answer">请以品牌主域名为准，通过页面顶部导航进入首页或内容分区。若链接来自第三方分享，建议回到主域名重新进入，避免使用来源不明的跳转地址。</div>
+        </details>
+        <details>
+          <summary>网页版可以投稿吗？</summary>
+          <div class="answer">可以。在创作指南板块点击“打开投稿入口”，填写作品信息与授权说明即可提交。视频建议使用常见封装格式，单个文件不超过平台提示的大小上限。</div>
+        </details>
+        <details>
+          <summary>为什么有些内容需要订阅后才能看？</summary>
+          <div class="answer">部分创作者会设置订阅可见的系列内容，用于连载或深度教程。订阅为免费功能，可在创作者档案页随时取消。</div>
+        </details>
+        <details>
+          <summary>收藏和点赞会同步到其他设备吗？</summary>
+          <div class="answer">登录同一账号后，收藏与点赞状态会在网页版与客户端之间同步。未登录状态下仅保存在当前浏览器，更换设备后不会保留。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section class="section" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">每周收到一份生活方式影像清单</h2>
+          <p>我们用一封不长的邮件，汇总本周值得一看的分区内容、创作方法与社区活动。可以随时退订，不会打扰你的收件箱。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="输入邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅清单</button>
+          <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="margin-bottom:.7rem">
+          <span class="dot" aria-hidden="true">甜</span><span>甜心vlog</span>
+        </a>
+        <p>甜心vlog 是面向生活方式创作者的影像社区，官网网页版提供内容浏览、创作者档案与投稿通道，记录可被实践的生活灵感。</p>
+      </div>
+      <div>
+        <h4>网页版导航</h4>
+        <ul>
+          <li><a href="#entry">官网入口说明</a></li>
+          <li><a href="#topics">内容分区</a></li>
+          <li><a href="#creators">创作者档案</a></li>
+          <li><a href="#guide">创作指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#topics">饮食与早餐</a></li>
+          <li><a href="#topics">城市出行</a></li>
+          <li><a href="#topics">居家改造</a></li>
+          <li><a href="#topics">手机影像</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与社区</h4>
+        <ul>
+          <li><a href="#guide">投稿入口</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top" data-copy="甜心vlog官网入口网页版页面链接">复制本页链接</a></li>
+          <li><a href="#top" data-action="join">加入社区</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 甜心vlog 官方网站 · 保留所有权利</span>
+      <div class="links">
+        <a href="#faq">使用说明</a>
+        <a href="#guide">投稿规范</a>
+        <a href="#entry">入口指引</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "甜心vlog官网入口网页版",
+  "alternateName": "甜心vlog",
+  "url": "https://www.tianxinvlog.example/",
+  "description": "甜心vlog 官方品牌网站，提供生活方式影像内容分区、创作者档案、创作指南与网页版入口说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "甜心vlog",
+    "url": "https://www.tianxinvlog.example/",
+    "description": "面向生活方式创作者的影像社区，记录日常饮食、出行、居家与影像创作。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tianxinvlog.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById("menuToggle");
+  var mainNav = document.getElementById("mainNav");
+  menuToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    menuToggle.textContent = open ? "✕" : "☰";
+    menuToggle.setAttribute("aria-label", open ? "收起导航菜单" : "展开导航菜单");
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      mainNav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded","false");
+      menuToggle.textContent = "☰";
+      menuToggle.setAttribute("aria-label","展开导航菜单");
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#topicGrid .vcard"));
+  var searchInput = document.getElementById("topicSearch");
+  var searchHint = document.getElementById("searchHint");
+  var emptyBox = null;
+  var activeFilter = "all";
+
+  function applyFilter(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute("data-tags") || "") + " " + card.textContent.toLowerCase();
+      var matchTag = activeFilter === "all" || (card.getAttribute("data-tags") || "").indexOf(activeFilter) > -1;
+      var matchText = !q || tags.toLowerCase().indexOf(q) > -1;
+      var visible = matchTag && matchText;
+      card.style.display = visible ? "" : "none";
+      if(visible) shown++;
+    });
+    var grid = document.getElementById("topicGrid");
+    if(shown === 0){
+      if(!emptyBox){
+        emptyBox = document.createElement("div");
+        emptyBox.className = "empty-msg";
+        grid.appendChild(emptyBox);
+      }
+      emptyBox.textContent = "暂未找到匹配内容，试试更换标签或搜索「出行」「影像」等关键词。";
+      searchHint.textContent = "0 条结果";
+    } else {
+      if(emptyBox){ emptyBox.remove(); emptyBox = null; }
+      searchHint.textContent = "当前显示 " + shown + " 条内容" + (activeFilter === "all" ? "" : " · 标签：" + activeFilter);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      chip.setAttribute("aria-pressed","true");
+      activeFilter = chip.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+
+  var searchIdle = null;
+  searchInput.addEventListener("input", function(){
+    if(searchIdle) clearTimeout(searchIdle);
+    searchIdle = setTimeout(applyFilter, 180);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var base = parseInt(btn.getAttribute("data-likes"), 10) || 0;
+      var pressed = btn.getAttribute("aria-pressed") === "true";
+      var span = btn.querySelector("span");
+      var now = pressed ? base : base + 1;
+      btn.setAttribute("aria-pressed", pressed ? "false" : "true");
+      span.textContent = now;
+      if(!pressed) toast("已点赞，感谢你的喜欢");
+    });
+  });
+
+  /* 关注切换 */
+  document.querySelectorAll("[data-follow]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.getAttribute("aria-pressed") === "true";
+      btn.setAttribute("aria-pressed", on ? "false" : "true");
+      btn.textContent = on ? "＋" : "✓";
+      btn.setAttribute("aria-label", (on ? "关注创作者" : "取消关注创作者") + btn.getAttribute("data-follow"));
+      toast(on ? "已取消关注 " + btn.getAttribute("data-follow") : "已关注 " + btn.getAttribute("data-follow") + "，更新将集中提示");
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast("链接已复制到剪贴板");
+      }).catch(function(){ toast("复制失败，请手动选择链接文本"); });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand("copy"); toast("链接已复制到剪贴板"); }
+      catch(e){ toast("复制失败，请手动选择链接文本"); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll("[data-copy]").forEach(function(el){
+    el.addEventListener("click", function(e){
+      e.preventDefault();
+      copyText(el.getAttribute("data-copy"));
+    });
+  });
+
+  /* 加入社区 / 投稿弹窗式反馈 */
+  document.querySelectorAll('[data-action="join"]').forEach(function(btn){
+    btn.addEventListener("click", function(){
+      toast("社区加入通道已开启：填写邮箱即可收到邀请说明");
+      var email = document.getElementById("subEmail");
+      if(email){
+        document.querySelector(".subscribe").scrollIntoView({behavior:"smooth", block:"center"});
+        setTimeout(function(){ email.focus({preventScroll:true}); }, 420);
+      }
+    });
+  });
+  document.querySelectorAll('[data-action="submit"]').forEach(function(btn){
+    btn.addEventListener("click", function(){
+      toast("投稿入口已打开，请先在下方订阅以接收审核反馈");
+      var email = document.getElementById("subEmail");
+      if(email){
+        document.querySelector(".subscribe").scrollIntoView({behavior:"smooth", block:"center"});
+        setTimeout(function(){ email.focus({preventScroll:true}); }, 420);
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById("subForm");
+  var subMsg = document.getElementById("subMsg");
+  subForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var email = document.getElementById("subEmail").value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      subMsg.textContent = "请输入有效的邮箱地址，例如 name@example.com。";
+      subMsg.style.color = "#ffd7e1";
+      document.getElementById("subEmail").focus();
+      return;
+    }
+    subMsg.textContent = "订阅成功，本周清单将发送至 " + email;
+    subMsg.style.color = "#c7f2df";
+    toast("订阅成功，感谢关注甜心vlog");
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 480){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  applyFilter();
+})();
+</script>
+
+</body>
+                </html>
